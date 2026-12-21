@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"importfreeimages": "آزاد تصویراں اندر گھن آؤ",
+	"importfreeimages-desc": "[http://www.flickr.com flickr] توں [[Special:ImportFreeImages|ٹھیک لائسنس آلیاں تصویراں اندر گھن آوݨ]] دا ہک طریقہ ݙیندے",
+	"importfreeimages_description": "اے صفحہ تساکوں Flickr توں درست اجازت آلیاں تصویراں ڳولݨ اتے انہاں کوں اپݨی وکی وچ اندر گھن آوݨ دی اجازت ݙیندے۔",
+	"importfreeimages_nophotosfound": "تہاڈے ڳول معیار '$1' کیتے کوئی تصویراں کائنی لبھیاں، مہربانی کرکے ولا کوشش کرو۔",
+	"importfreeimages_owner": "مصنف",
+	"importfreeimages_importthis": "اے اندر گھن آؤ",
+	"importfreeimages_next": "اڳلا $1",
+	"importfreeimages_size_square": "مربع",
+	"importfreeimages_size_thumbnail": "تھمب نیل",
+	"importfreeimages_size_small": "ننڍا",
+	"importfreeimages_size_medium": "درمیانہ",
+	"importfreeimages_size_large": "وڈا",
+	"importfreeimages_size_original": "اصل"
+}
